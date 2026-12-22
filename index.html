@@ -160,13 +160,13 @@
 
             <div class="project-grid security-grid">
 
-                <!-- APPLICATION SECURITY ASSESSMENT -->
+                <!-- OWASP ZAP BASELINE ASSESSMENT -->
                 <article class="project-card featured-card">
 
                     <div class="card-topline">
 
                         <span class="status status-progress">
-                            In progress
+                            Initial assessment complete
                         </span>
 
                         <span class="card-index">
@@ -177,33 +177,41 @@
 
                     <h3>
                         <a
-                            href="https://github.com/waynegriffinjr/ai-task-manager-dashboard"
+                            href="https://github.com/waynegriffinjr/the-porch-exchange"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            AI Task Manager Security Assessment ↗
+                            Porch Exchange — OWASP ZAP Baseline ↗
                         </a>
                     </h3>
 
                     <p>
-                        Security assessment of my FastAPI, Streamlit,
-                        SQLite, and JWT-backed application. Using OWASP
-                        ZAP to examine the application and its exposed
-                        endpoints, with additional testing focused on
-                        authentication, authorization, input handling,
-                        and user data isolation.
+                        Performed an initial OWASP ZAP baseline assessment
+                        against my containerized FastAPI application.
+                        Addressed two low-risk response-header findings
+                        by adding X-Content-Type-Options: nosniff and
+                        Cross-Origin-Resource-Policy: same-origin
+                        in the FastAPI application, then verified the
+                        headers in a live HTTP 200 response.
+                    </p>
+
+                    <p>
+                        This initial assessment focused on baseline
+                        security observations and remediation. It is
+                        not a comprehensive penetration test or full
+                        application security audit.
                     </p>
 
                     <ul class="tag-list">
-                        <li>OWASP ZAP</li>
+                        <li>OWASP ZAP 2.17.0</li>
                         <li>FastAPI</li>
-                        <li>JWT</li>
                         <li>Docker</li>
+                        <li>HTTP Security Headers</li>
                     </ul>
 
                     <a
                         class="text-link"
-                        href="https://github.com/waynegriffinjr/ai-task-manager-dashboard"
+                        href="https://github.com/waynegriffinjr/the-porch-exchange"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
@@ -292,7 +300,6 @@
             </p>
 
         </section>
-
 
 
         <!-- SOFTWARE AND AI PROJECTS -->
@@ -525,6 +532,7 @@
                 <article class="project-card">
 
                     <div class="card-topline">
+
                         <span class="project-type">
                             Python · Security fundamentals
                         </span>
@@ -532,9 +540,12 @@
                         <span class="card-index">
                             05 / PYTHON
                         </span>
+
                     </div>
 
-                    <h3>Python Access-List File Update Algorithm</h3>
+                    <h3>
+                        Python Access-List File Update Algorithm
+                    </h3>
 
                     <p>
                         Python algorithm that updates an employee IP address
